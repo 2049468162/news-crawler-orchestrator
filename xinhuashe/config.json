@@ -1,0 +1,17 @@
+﻿{
+  "api": {
+    "base_url": "https://mapi.xinhuaxmt.com",
+    "endpoint": "/1103/c/youthapi/column/columnnewslist",
+    "device_access_id": "YOUR_DEVICE_ACCESS_ID",
+    "signature": "YOUR_SIGNATURE",
+    "signature_note": "此签名已过期，需要从抓包中获取最新签名",
+    "signature_updated_at": "2026-01-28 18:29:28"
+  },
+  "request": {
+    "default_cid": "174",
+    "default_page_size": 15,
+    "request_delay": 1.0,
+    "timeout": 30
+  }
+}
+

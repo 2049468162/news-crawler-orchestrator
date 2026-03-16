@@ -1,0 +1,15 @@
+{
+  "api_base_url": "https://mappv5.caixin.com",
+  "channel_id": 6,
+  "channel_name": "政经",
+  "page_size": 20,
+  "page_num": 1,
+  "storage_path": "data/articles.json",
+  "crawl_interval": 0.5,
+  "log_level": "INFO",
+  "log_file": "logs/crawler.log",
+  "retry_times": 3,
+  "retry_delay": 5,
+  "timeout": 30,
+  "max_consecutive_failures": 5
+}

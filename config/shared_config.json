@@ -1,0 +1,23 @@
+{
+  "task_interval": 3000,
+  "selected_tasks": [
+    "川观新闻",
+    "新华社新闻",
+    "财新新闻",
+    "上观新闻",
+    "时刻新闻",
+    "封面新闻",
+    "顶端新闻",
+    "海报新闻",
+    "湖北新闻",
+    "九派新闻",
+    "百度时评"
+  ],
+  "ip_pool_list": [],
+  "max_ip_switch": 3,
+  "last_run_status": "stopped",
+  "last_run_time": "2026-01-31 21:06:57",
+  "task_loop_interval": 60,
+  "wecom_enabled": false,
+  "wecom_webhook_url": ""
+}

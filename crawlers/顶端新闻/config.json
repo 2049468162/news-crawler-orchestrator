@@ -1,0 +1,7 @@
+{
+  "crawler_name": "顶端新闻",
+  "api_url": "https://swnews.dingxinwen.com/api/user/targetNews",
+  "request_timeout": 30,
+  "retry_times": 3,
+  "data_file": "data.json"
+}

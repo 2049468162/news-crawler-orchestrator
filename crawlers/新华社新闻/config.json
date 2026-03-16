@@ -1,0 +1,7 @@
+{
+  "crawler_name": "新华社新闻",
+  "api_url": "https://mapi.xinhuaxmt.com",
+  "request_timeout": 30,
+  "retry_times": 3,
+  "data_file": "data.json"
+}

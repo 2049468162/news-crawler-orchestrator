@@ -1,0 +1,7 @@
+{
+  "crawler_name": "上观新闻",
+  "api_url": "https://www.shobserver.com",
+  "request_timeout": 30,
+  "retry_times": 3,
+  "data_file": "data.json"
+}

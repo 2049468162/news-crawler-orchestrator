@@ -1,0 +1,7 @@
+{
+  "crawler_name": "时刻新闻",
+  "api_url": "https://a.rednet.cn/dispatch",
+  "request_timeout": 30,
+  "retry_times": 3,
+  "data_file": "data.json"
+}

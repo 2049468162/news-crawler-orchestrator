@@ -1,0 +1,7 @@
+{
+  "crawler_name": "百度时评",
+  "api_url": "https://mbd.baidu.com/webpage",
+  "request_timeout": 30,
+  "retry_times": 3,
+  "data_file": "data.json"
+}

@@ -1,0 +1,7 @@
+{
+  "crawler_name": "湖北新闻",
+  "api_url": "https://hbrbapi.hubeidaily.net",
+  "request_timeout": 30,
+  "retry_times": 3,
+  "data_file": "data.json"
+}

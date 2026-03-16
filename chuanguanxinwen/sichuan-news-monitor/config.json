@@ -1,0 +1,32 @@
+﻿{
+  "api_url": "https://cbgcapi.scol.com.cn/getOtherChannels",
+  "polling_interval": 0.5,
+  "output_file": "articles.json",
+  "log_level": "INFO",
+  "headers": {
+    "User-Agent": "covermedia-android",
+    "tenantId": "0",
+    "fmio_token": "YOUR_FMIO_TOKEN",
+    "fmio_appid": "rmt_cbgc",
+    "Content-Type": "application/x-www-form-urlencoded",
+    "Host": "cbgcapi.scol.com.cn",
+    "Connection": "Keep-Alive",
+    "Accept-Encoding": "gzip"
+  },
+  "form_data": {
+    "switch_suggest": "1",
+    "data": "{\"tab_id\":1,\"auto_switch\":true}",
+    "vno": "12.1.2",
+    "sign": "YOUR_SIGN",
+    "channel": "myapp_159",
+    "client": "android",
+    "teen_mode": "0",
+    "app_vno": "12.1.2",
+    "deviceid": "f7f4b59e-e712-3bbf-a7a9-6448f51b21f9-DGPQ",
+    "account": "1effe5df-c7b8-47cb-b34b-53ff521686fa",
+    "timestamp": "1769507134406",
+    "token": ""
+  }
+}
+
+

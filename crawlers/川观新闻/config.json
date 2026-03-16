@@ -1,0 +1,7 @@
+{
+  "crawler_name": "川观新闻",
+  "api_url": "https://api.example.com/chuanguan",
+  "request_timeout": 30,
+  "retry_times": 3,
+  "data_file": "data.json"
+}

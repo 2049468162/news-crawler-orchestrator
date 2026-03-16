@@ -1,0 +1,26 @@
+完整安装
+pip install -r requirements.txt
+最小安装（仅核心功能）
+pip install requests PyQt5
+使用国内镜像加速
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+运行程序
+GUI界面（默认）
+python main.py
+或
+
+python main.py --gui
+CLI界面
+python main.py --cli
+查看帮助
+python main.py --help
+快速开始（完整流程）
+
+# 1. 安装依赖
+pip install -r requirements.txt
+
+# 2. 启动GUI界面
+python main.py
+
+# 或启动CLI界面
+python main.py --cli

@@ -1,0 +1,152 @@
+# ============================================================================
+# 多爬虫任务管理程序 - 依赖列表
+# Multi-Crawler Task Management System - Requirements
+# ============================================================================
+#
+# Python版本要求: Python 3.7+
+# 推荐版本: Python 3.9+ 或 Python 3.10+
+#
+# 安装方法:
+#   完整安装: pip install -r requirements.txt
+#   最小安装: pip install requests PyQt5
+#   仅CLI:    pip install requests
+#
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# 核心依赖（必需）
+# Core Dependencies (Required)
+# ----------------------------------------------------------------------------
+
+requests>=2.28.0
+# HTTP请求库，用于所有爬虫的网络请求和企业微信推送
+# HTTP library for all crawlers and WeChat Work notifications
+# 使用位置: core/wecom_notifier.py, core/ip_pool_manager.py, 所有爬虫模块
+
+# ----------------------------------------------------------------------------
+# GUI界面依赖（GUI模式必需，CLI模式可选）
+# GUI Dependencies (Required for GUI mode, Optional for CLI mode)
+# ----------------------------------------------------------------------------
+
+PyQt5>=5.15.0
+# GUI界面开发框架，提供深色科技风主题界面
+# GUI framework for dark tech-style interface
+# 使用位置: gui/*.py
+# 注意: 如果只使用CLI模式，可以不安装此依赖
+
+# ----------------------------------------------------------------------------
+# 特定爬虫依赖（可选）
+# Crawler-Specific Dependencies (Optional)
+# ----------------------------------------------------------------------------
+
+gmssl>=3.2.1
+# SM3国密算法库，用于新华社爬虫的签名生成
+# SM3 cryptographic algorithm for Xinhua News crawler signature
+# 使用位置: xinhuashe/signature_generator.py
+# 注意: 仅运行新华社爬虫时需要
+
+selenium>=4.0.0
+# 浏览器自动化工具，用于需要JavaScript渲染的页面
+# Browser automation for JavaScript-rendered pages
+# 使用位置: 部分爬虫可能需要（当前未直接使用）
+# 注意: 需要配合浏览器驱动（ChromeDriver/GeckoDriver）使用
+
+beautifulsoup4>=4.11.0
+# HTML/XML解析库，用于复杂页面结构解析
+# HTML/XML parsing library for complex page structures
+# 使用位置: 部分爬虫可能需要（当前未直接使用）
+
+lxml>=4.9.0
+# 高性能XML/HTML解析器，beautifulsoup4的后端
+# High-performance XML/HTML parser, backend for beautifulsoup4
+# 使用位置: beautifulsoup4的依赖
+
+# ----------------------------------------------------------------------------
+# 开发依赖（可选）
+# Development Dependencies (Optional)
+# ----------------------------------------------------------------------------
+
+pytest>=7.0.0
+# 单元测试框架
+# Unit testing framework
+# 使用: pytest tests/
+
+pytest-cov>=3.0.0
+# 测试覆盖率工具
+# Test coverage tool
+# 使用: pytest --cov=core --cov=gui --cov=cli
+
+black>=22.0.0
+# 代码格式化工具
+# Code formatter
+# 使用: black .
+
+flake8>=4.0.0
+# 代码风格检查工具
+# Code style checker
+# 使用: flake8 .
+
+# ============================================================================
+# Python标准库（无需安装）
+# Python Standard Library (No installation required)
+# ============================================================================
+#
+# 以下模块是Python标准库的一部分，无需在requirements.txt中列出：
+#
+# 核心模块:
+#   - sys, os, json, time, datetime, pathlib, argparse
+#
+# 多线程/并发:
+#   - threading, subprocess
+#
+# 数据结构:
+#   - typing, dataclasses, enum, abc
+#
+# 日志和调试:
+#   - logging, traceback
+#
+# 其他:
+#   - hashlib, random, platform, signal, importlib, gzip
+#
+# ============================================================================
+
+# ============================================================================
+# 安装说明
+# Installation Instructions
+# ============================================================================
+#
+# 1. 创建虚拟环境（推荐）:
+#    python -m venv venv
+#    source venv/bin/activate  # Linux/macOS
+#    venv\Scripts\activate     # Windows
+#
+# 2. 安装依赖:
+#    pip install -r requirements.txt
+#
+# 3. 验证安装:
+#    python main.py --help
+#
+# 4. 如果安装失败，尝试使用国内镜像:
+#    pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+#
+# ============================================================================
+
+# ============================================================================
+# 常见问题
+# Common Issues
+# ============================================================================
+#
+# Q1: PyQt5安装失败？
+# A1: 尝试使用系统包管理器:
+#     - Ubuntu/Debian: sudo apt-get install python3-pyqt5
+#     - CentOS/RHEL: sudo yum install python3-qt5
+#     - macOS: brew install pyqt5
+#
+# Q2: gmssl安装失败？
+# A2: 尝试从源码安装:
+#     pip install git+https://github.com/duanhongyi/gmssl.git
+#
+# Q3: 依赖冲突？
+# A3: 使用虚拟环境隔离依赖
+#
+# ============================================================================
